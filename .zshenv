@@ -1,4 +1,7 @@
-export ZDOTDIR="$HOME/.config/zsh"   # everything else (.zprofile, .zshrc) lives here instead of $HOME
-export SHELL_SESSIONS_DISABLE=1      # stop Terminal.app from creating ~/.zsh_sessions/
-export XDG_CACHE_HOME="$HOME/.config/cache"   # keeps generated cache out of $HOME
-export LESSHISTFILE="$ZDOTDIR/lesshst"   # less's search-history file defaults to ~/.lesshst otherwise
+export ZDOTDIR="$HOME/.config/zsh"
+
+export XDG_CONFIG_HOME="${XDG_CONFIG_HOME:-$HOME/.config}"
+export XDG_CACHE_HOME="${XDG_CACHE_HOME:-$HOME/.cache}"
+export XDG_DATA_HOME="${XDG_DATA_HOME:-$HOME/.local/share}"
+export XDG_STATE_HOME="${XDG_STATE_HOME:-$HOME/.local/state}"
+

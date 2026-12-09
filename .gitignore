@@ -1,7 +1,0 @@
-# Runtime state — generated, never tracked
-.config/cache/
-.config/zsh/.zsh_history
-.config/zsh/.zcompdump*
-.config/zsh/.zcompcache/
-.config/zsh/lesshst
-.DS_Store
